@@ -1,0 +1,17 @@
+{
+    "Beige": {
+        "Color": [0.357164, 0.300544, 0.257441], 
+        "Metallicness": 0.1,
+        "Roughness": 0.6
+    },
+    "Brown": {
+        "Color": [0.16, 0.14, 0.12], 
+        "Metallicness": 0.1,
+        "Roughness": 0.6
+    },
+    "Black": {
+        "Color": [0.0, 0.0, 0.0], 
+        "Metallicness": 0.1,
+        "Roughness": 0.6
+    }
+}

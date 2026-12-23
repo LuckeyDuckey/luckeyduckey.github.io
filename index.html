@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Charlie Ashton - Personal Site</title>
+        <meta name="description" content="Charlie Ashton (Software Developer) learn about me, explore my personal projects and my profressional experience">
+        <link rel="icon" type="image/png" href="Data/Icons/Website.png">
+
+        <meta property="og:type" content="website">
+        <meta property="og:title" content="Charlie Ashton - Personal Site">
+        <meta property="og:description" content="Charlie Ashton (Software Developer) learn about me, explore my personal projects and my profressional experience">
+        <meta property="og:image" content="http://localhost:8000/Data/Icons/Website.png">
+
+        <link rel="stylesheet" href="Styles/Main.css">
+    </head>
+
+    <body>
+        <div id="ErrorContent">
+            <div id="ErrorIcon">&times;</div>
+            <h2 id="ErrorTitle">Warning</h2>
+            <p id="ErrorBody">Placeholder</p>
+            <button id="ErrorCloseButton" type="button">Close</button>
+        </div>
+
+        <div id="LoadingContent">
+            <div class="LoadingDot"></div>
+            <div class="LoadingDot"></div>
+            <div class="LoadingDot"></div>
+        </div>
+
+        <div id="ModernContent" class="Open">
+            <div id="MainContainer" intro-animation-container>
+                <button id="ActiveContentTypeButton" type="button">‹</button>
+
+                <div id="HeaderContainer" intro-animation-container>
+                    <h1>Charlie Ashton</h1>
+
+                    <div id="InformationContainer">
+                        <svg width="3.2cqw" height="3.2cqw" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                            <title>Job Role</title>
+                            <path fill="currentcolor" d="M452 120h-76C376 53.726 322.274 0 256 0S136 53.726 136 120H60c-33.137 0-60 26.863-60 60v272c0
+                                33.137 26.863 60 60 60h392c33.137 0 60-26.863 60-60V180c0-33.137-26.863-60-60-60M256 60c33.137 0 60 26.863 60 60H196c0-33.137
+                                26.863-60 60-60m146 200v20c0 16.569-13.431 30-30 30s-30-13.431-30-30v-20H170v20c0 16.569-13.431 30-30 30s-30-13.431-30-30v-20c-16.569
+                                0-30-13.431-30-30s13.431-30 30-30h292c16.569 0 30 13.431 30 30s-13.431 30-30 30"/>
+                        </svg>
+
+                        <p>Software Developer</p>
+
+                        <svg width="3.2cqw" height="3.2cqw" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                            <title>Location</title>
+                            <path fill="currentcolor" d="M32 0C18.746 0 8 10.746 8 24c0 5.219 1.711 10.008 4.555 13.93.051.094.059.199.117.289l16 24a4 4 0 0 0
+                                6.656 0l16-24c.059-.09.066-.195.117-.289C54.289 34.008 56 29.219 56 24 56 10.746 45.254 0 32 0m0 32a8 8 0 1 1 0-16 8 8 0 0 1 0 16"/>
+                        </svg>
+
+                        <p>St. Helens, England</p>
+
+                        <svg width="3.2cqw" height="3.2cqw" viewBox="3 2.0 18 20" xmlns="http://www.w3.org/2000/svg">
+                            <title>Date of Birth</title>
+                            <path fill="currentColor" d="M20 17.415V20c-.046 1.147-.854 1.954-2 2H6c-1.146-.046-1.954-.853-2-2v-2.585c1.037.264 1.233-.171
+                                2.066-.715.165-.108.277-.167.474-.192.562-.072.913.385 1.362.629a3 3 0 0 0 2.862 0c.449-.244.801-.701
+                                1.362-.629.306.039.498.223.74.392.598.415 1.277.644 2.012.592.426-.03.844-.151 1.219-.355.45-.244.801-.701
+                                1.363-.629.197.025.309.084.474.192.833.544 1.029.979 2.066.715m-1.593-8.387C19.931 9.234 20.95 10.499 21 12v2c-.023.53-.259 1.003-.722
+                                1.282-.283.171-.62.249-.949.211-.85-.097-1.287-1.092-2.122-.985-.306.039-.498.223-.74.392-.598.415-1.277.644-2.012.592a3 3 0 0
+                                1-1.219-.355c-.449-.244-.801-.701-1.362-.629-.306.039-.498.223-.74.392-.598.415-1.277.644-2.012.592a3 3 0 0
+                                1-1.22-.355c-.368-.2-.674-.574-1.109-.629-.904-.116-1.317 1.052-2.372.992a1.52 1.52 0 0 1-1.327-.97A1.5 1.5 0 0 1 3
+                                14v-2c.057-1.707 1.292-2.942 3-3h12Zm-6.034-6.956c.444.179 1.053.842 1.374 1.201.579.646 1.091 1.432 1.221 2.306.291 1.963-1.419
+                                3.658-3.375 3.394-1.62-.219-2.802-1.773-2.561-3.394.115-.773.532-1.47 1.017-2.067.286-.352.604-.682.945-.981.397-.348.828-.6811.379-.459"/>
+                        </svg>
+
+                        <p>Jun 2006</p>
+                    </div>
+
+                    <div id="SocialsContainer">
+                        <a href="" target="_blank" title="Certificate (NOT IMPLEMENTED)">
+                            <img src="Data/Icons/Socials/Certificate.png" alt="Certificate">
+                        </a>
+                        <a href="https://github.com/LuckeyDuckey" target="_blank" title="Github">
+                            <img src="Data/Icons/Socials/GithubIcon.png" alt="Github">
+                        </a>
+                        <a href="mailto:charlieashtond@gmail.com" target="_blank" title="Email">
+                            <img src="Data/Icons/Socials/EmailIcon.png" alt="Email">
+                        </a>
+                        <a href="" target="_blank" title="CV (NOT IMPLEMENTED)">
+                            <img src="Data/Icons/Socials/CVIcon.png" alt="CV">
+                        </a>
+                        <a href="https://github.com/LuckeyDuckey/luckeyduckey.github.io" target="_blank" title="Source Code">
+                            <img src="Data/Icons/Socials/SourceCodeIcon.png" alt="Source Code">
+                        </a>
+                    </div>
+                </div>
+        
+                <div id="AboutMeContainer" intro-animation-container>
+                    <h2>About Me</h2>
+                    <p>
+                        I'm a software developer with 8+ years of programming experience,
+                        driven by a passion for creating things, from graphical applications and
+                        game engines to tools and frameworks. Python is my language of
+                        choice but im more than capable with many others. My interests span
+                        graphics programming, cybersecurity, and deep learning, and I'm
+                        always exploring new technologies, wherever my curiosity takes me
+                    </p>
+
+                    <br>
+
+                    <div class="TechnologiesCarousel ScrollLeft">
+                        <div class="TechnologiesContainer">
+                            <img src="Data/Icons/Languages/PythonIcon.png" alt="Python"><span>Python</span>
+                            <img src="Data/Icons/Languages/CPPIcon.png" alt="CPP"><span>C++</span>
+                            <img src="Data/Icons/Languages/JavascriptIcon.png" alt="Javascript"><span>Javascript</span>
+                            <img src="Data/Icons/Languages/HTMLIcon.png" alt="HTML"><span>HTML</span>
+                            <img src="Data/Icons/Languages/CSSIcon.png" alt="CSS"><span>CSS</span>
+                            <img src="Data/Icons/Languages/PHPIcon.png" alt="PHP"><span>PHP</span>
+                            <img src="Data/Icons/Languages/SQLIcon.png" alt="SQL"><span>SQL</span>
+                            <img src="Data/Icons/Languages/RabbitMQIcon.png" alt="RabbitMQ"><span>RabbitMQ</span>
+                        </div>
+                    </div>
+
+                    <br>
+
+                    <div class="TechnologiesCarousel ScrollRight">
+                        <div class="TechnologiesContainer">
+                            <img src="Data/Icons/Libraries/PygameIcon.png" alt="Pygame"><span>Pygame</span>
+                            <img src="Data/Icons/Libraries/LaravelIcon.png" alt="Laravel"><span>Laravel</span>
+                            <img src="Data/Icons/Libraries/OpenGLIcon.png" alt="OpenGL"><span>OpenGL</span>
+                            <img src="Data/Icons/Libraries/WebGLIcon.png" alt="WebGL2"><span>WebGL2</span>
+                            <img src="Data/Icons/Libraries/ReactIcon.png" alt="React"><span>React.js</span>
+                            <img src="Data/Icons/Libraries/BackboneIcon.png" alt="Backbone"><span>Backbone.js</span>
+                            <img src="Data/Icons/Libraries/TensorFlowIcon.png" alt="TensorFlow"><span>TensorFlow</span>
+                            <img src="Data/Icons/Libraries/GitIcon.png" alt="Git"><span>Git</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="PersonalProjectsContainer" intro-animation-container>
+                    <h2>Personal Projects</h2>
+                    <p>
+                        Below is a small selection of personal projects that I've built over the
+                        years, the following are those which I'm most proud of, ranging from
+                        old experiments to more polished and complex, recent work
+                    </p>
+
+                    <br>
+
+                    <div id="PersonalProjectsListContainer" intro-animation-container>
+                        <a href="https://github.com/LuckeyDuckey/luckeyduckey.github.io" target="_blank" class="PersonalProjectCard">
+                            <b style="color: white">Personal Website</b> WebGL2 portfolio website <hr class="Separator"> 2026
+                        </a>
+                        <a href="https://github.com/LuckeyDuckey/PasswordVault" target="_blank" class="PersonalProjectCard">
+                            <b style="color: white">Password Vault</b> Password locker fernet encryption <hr class="Separator"> 2025
+                        </a>
+                        <a href="https://github.com/LuckeyDuckey/Forbidden" target="_blank" class="PersonalProjectCard">
+                            <b style="color: white">Forbidden</b> Visual demo Pygame and ModernGL <hr class="Separator"> 2025
+                        </a>
+                        <a href="https://github.com/LuckeyDuckey/PYRA" target="_blank" class="PersonalProjectCard">
+                            <b style="color: white">PYRA</b> GUI library for Python and Pygame <hr class="Separator"> 2025
+                        </a>
+                        <a href="https://github.com/LuckeyDuckey/GLaDOS-Terminal" target="_blank" class="PersonalProjectCard">
+                            <b style="color: white">GLaDOS Terminal</b> Chatbot of GLaDOS from Portal <hr class="Separator"> 2024
+                        </a>
+                        <a href="https://github.com/LuckeyDuckey/Pygame_Lighting_Engine" target="_blank" class="PersonalProjectCard">
+                            <b style="color: white">Lighting Engine</b> 2D lighting framework Pygame <hr class="Separator"> 2023
+                        </a>
+                    </div>
+                </div>
+
+                <div id="ExperienceContainer" intro-animation-container>
+                    <h2>Experience</h2>
+                    <p>
+                        My professional journey as a software developer began in 2024. However, my
+                        experience extends beyond what's listed below, as I've been programming as
+                        a hobby since I was around 12 years old
+                    </p>
+
+                    <br>
+
+                    <div id="ExperienceListContainer" intro-animation-container>
+                        <div class="ExperienceCard">
+                            <div class="ExperienceCardHeader">
+                                <p><b style="color: white">Junior Software Developer</b> <br> Go Live Data</p>
+                                <p class="ExperienceDates">Mar 2026 - Present</p>
+                            </div>
+
+                            <p>
+                                After completing my Level 4 Software Developer apprenticeship with a
+                                distinction (the highest possible grade), I progressed to a Junior Software
+                                Developer role. Since then, my responsibilities have continued to grow in
+                                complexity and impact as I've developed and demonstrated my abilities
+                            </p>
+                        </div>
+
+                        <div class="ExperienceCard">
+                            <div class="ExperienceCardHeader">
+                                <p><b style="color: white">Apprentice Software Developer</b> <br> Go Live Data</p>
+                                <p class="ExperienceDates">Sep 2024 - Mar 2026</p>
+                            </div>
+                            
+                            <p>
+                                Shortly after completing my A-levels, I joined Go Live Data as an Apprentice
+                                Software Developer. Working primarily with PHP, Laravel, JavaScript, Backbone.js,
+                                SQL and RabbitMQ, I contributed to unit testing, bug fixes, legacy code refactoring
+                                and new feature development across our platforms
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <canvas id="RetroContent"></canvas>
+
+        <script src="Scripts/RenderingElements/Emission/Abstract.js"></script>
+        <script src="Scripts/RenderingElements/Emission/Terminal.js"></script>
+        <script src="Scripts/RenderingElements/Emission/Default.js"></script>
+        <script src="Scripts/RenderingElements/Light.js"></script>
+        <script src="Scripts/RenderingElements/Object.js"></script>
+        <script src="Scripts/RenderingElements/Camera.js"></script>
+
+        <script src="Scripts/RenderingHelpers/Program.js"></script>
+        <script src="Scripts/RenderingHelpers/Mesh.js"></script>
+        <script src="Scripts/RenderingHelpers/Materials.js"></script>
+        <script src="Scripts/RenderingHelpers/Matrix4x4.js"></script>
+        <script src="Scripts/RenderingHelpers/Transform.js"></script>
+        <script src="Scripts/RenderingHelpers/FrameBuffer.js"></script>
+
+        <script src="Scripts/RenderingPasses/ShadowPass.js"></script>
+        <script src="Scripts/RenderingPasses/GeometryPass.js"></script>
+        <script src="Scripts/RenderingPasses/LightingPass.js"></script>
+        <script src="Scripts/RenderingPasses/PostProcessingPass.js"></script>
+        <script src="Scripts/RenderingPasses/AntiAliasingPass.js"></script>
+        
+        <script src="Scripts/ErrorContent.js"></script>
+        <script src="Scripts/LoadingContent.js"></script>
+        <script src="Scripts/ModernContent.js"></script>
+        <script src="Scripts/RetroContent.js"></script>
+        <script src="Scripts/Main.js"></script>
+    </body>
+</html>
+
+<!-- Rename the old personal site repo, and push new one up to github -->
