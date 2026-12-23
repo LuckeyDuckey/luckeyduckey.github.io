@@ -61,4 +61,4 @@ Learn more: [FXAA paper (NVIDIA)](https://developer.download.nvidia.com/assets/g
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details
