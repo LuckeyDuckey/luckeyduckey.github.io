@@ -29,7 +29,7 @@ class Light {
 
     Update(ProgramTime) {
         // Geometry is hidden when the screen is vertical so skip this function
-        if (VerticalContentQuery.matches) {
+        if (VerticalContentQuery.matches && ProgramTime !== 0.0) {
             return;
         }
 
